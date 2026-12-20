@@ -1,7 +1,7 @@
 namespace workflow_summary;
 
 import std;
-import .internal.core;
+import .internal.workflow_summary_core;
 
 struct JobSummary {
     ok:        bool      = false,
@@ -26,7 +26,7 @@ fn render_summary(job: const u8[:], passed: i64, failed: i64, skipped: i64, max_
     buf.append("## ");
     buf.append(job);
     buf.append(": ");
-    buf.append(core::status_word(all_green));
+    buf.append(workflow_summary_core::status_word(all_green));
     buf.append(" (");
     buf.append(str(passed)[..]);
     buf.push(47);
