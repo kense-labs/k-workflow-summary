@@ -1,0 +1,8 @@
+{
+  "scope": "CI 作业摘要 Markdown 渲染器，统计通过/失败/跳过作业并推导总体结论（PASS/FAIL），强制摘要大小预算上限。",
+  "domain": "通过/失败/跳过作业计数与字节上限共 32 组摘要渲染验证。",
+  "mutant": [
+    "    let all_green = failed == 0;",
+    "    let all_green = failed <= 1;"
+  ]
+}
